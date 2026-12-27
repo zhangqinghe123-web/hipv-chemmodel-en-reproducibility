@@ -1,0 +1,10 @@
+﻿code,strategy,cells,area_1e4km2,reduction_pct,averted_pct,cost_pct,net_pct,bcr
+Base,Uncontrolled baseline,1721,110.1821,0.00,0.00,0.00,0.00,nan
+A1,Blanket acaricide (benchmark),1647,105.2786,4.45,3.95,21.48,-17.53,0.18
+M1,Blanket host resistance,1241,78.5051,28.75,29.84,6.14,23.70,4.86
+M1t,Targeted host resistance,1476,93.9381,14.74,16.37,5.32,11.05,3.08
+M2,Predator release + conservation,1624,103.7494,5.84,8.76,12.89,-4.13,0.68
+M3,Reservoir sanitation,1374,87.2433,20.82,20.47,7.16,13.31,2.86
+E1,M1t + M3,995,62.3419,43.42,40.59,12.49,28.10,3.25
+E2,M1t + M2 + M3,787,48.8270,55.69,49.92,25.38,24.54,1.97
+E3,M1 + M2 + M3 (blanket),578,35.5231,67.76,61.29,26.19,35.10,2.34

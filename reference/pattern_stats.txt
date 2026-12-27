@@ -1,0 +1,2 @@
+chi=0.5 xi=7.5500 xi_c=5.0333 band=[0.2556,6.0333] s*=2.5521 lambda=3.933
+amplitude(T)=0.0112  u2max=0.3222  Pmin=0.2525  Pmax=0.2548
